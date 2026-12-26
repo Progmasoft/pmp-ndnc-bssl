@@ -18,7 +18,7 @@ Licence publique restreinte (Source-Available) basée sur PMP-BsSL 1.1. Autorise
 
 | Langue | Formats | Préfixe URL de stockage |
 | --- | --- | --- |
-| `en-US` (canonique) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://storage.progmasoft.com/license/en-us/pmp-ndnc-bssl/1.1/` |
-| `fr-FR` (traduction officielle) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://storage.progmasoft.com/license/fr-fr/pmp-ndnc-bssl/1.1/` |
+| `en-US` (canonique) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://progmasoft.github.io/pmp-ndnc-bssl/` |
+| `fr-FR` (traduction officielle) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | `https://progmasoft.github.io/pmp-ndnc-bssl/fr-fr/` |
 
 Voir [README.md](README.md) pour la présentation en anglais.
